@@ -1,1 +1,1 @@
-On this page we want to work out good descriptions for the sections.
+On this page we want to work out good descriptions for the sections. Find general discussion about the sections in https://github.com/dguo/make-a-readme/issues/17.
